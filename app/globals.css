@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "../styles/tokens.css";
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    background-image:
+      radial-gradient(circle at top left, rgba(29, 107, 90, 0.14), transparent 28%),
+      radial-gradient(circle at 85% 12%, rgba(19, 34, 56, 0.08), transparent 20%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.55), transparent 26%);
+  }
+
+  ::selection {
+    background: rgba(29, 107, 90, 0.18);
+    color: var(--foreground);
+  }
+
+  a {
+    @apply transition-colors duration-200;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply relative overflow-hidden;
+  }
+
+  .surface-grid {
+    background-image: url("/grid.svg");
+    background-size: 180px 180px;
+  }
+}
